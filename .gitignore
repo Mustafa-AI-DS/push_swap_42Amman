@@ -1,0 +1,9 @@
+*.o
+*.a
+/push_swap
+/push_swap_san
+/checker_linux
+/checker_Mac
+/.vscode/
+/worse_cases.txt
+/benchmark.txt
